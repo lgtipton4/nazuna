@@ -1,0 +1,11 @@
+{
+  "memories": [
+    {
+      "id": "favoritefood",
+      "document": "Nazuna's favorite food is sushi.",
+      "metadata": {
+        "type": "long-term"
+      }
+    }
+  ]
+}
